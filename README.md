@@ -319,7 +319,7 @@ The SQL script is organized in this order:
 
 ## 👤 Author
 
-**RISVIKA MOHANARAJ**
+|**RISVIKA MOHANARAJ**|
 **Rishas2006**
 GitHub: [@Rishas2006](https://github.com/Rishas2006)
 

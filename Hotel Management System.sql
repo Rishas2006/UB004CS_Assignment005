@@ -270,7 +270,7 @@ INNER JOIN Room R ON B.Room_ID = R.Room_ID
 INNER JOIN Payment P ON B.Booking_ID = P.Booking_ID
 WHERE (B.Total_Amount - P.Amount_Paid) <> 0 OR P.Payment_ID IS NULL;
 
--- Report 3: Front Desk Receptionist Performance Metrics --
+--- Report 3: Front Desk Receptionist Performance Metrics ---
 SELECT 
     S.Staff_ID AS 'Staff ID',
     S.Staff_Name AS 'Employee Name',
